@@ -13,13 +13,23 @@ Ele abre como um app comum, em tela cheia, e mantém sua conta conectada. Aqui f
 
 **Baixe o `Clareira-<versão>.apk` da [última versão](https://github.com/AntonioHKZ/clareira-releases/releases/latest)** (parte Assets da página), direto pelo celular.
 
+## O que ele faz
+
+- **Sem anúncios** nos vídeos.
+- **Quadrinho (miniplayer):** continue navegando enquanto o vídeo toca.
+- **Telinha fora do app**, com tocar, pausar, voltar e avançar 10 segundos.
+- **Tela cheia ao girar o celular**, com a lista de mais vídeos ao arrastar para cima.
+- **Som com a tela apagada**, se você ligar a opção na engrenagem do vídeo.
+- **Controles no fone, na tela de bloqueio e na notificação.**
+- **Aviso de versão nova**, com a instalação pelo próprio app.
+
 ## Como instalar
 
 1. Baixe o `Clareira-<versão>.apk` pelo link acima e toque no arquivo (ele fica em **Downloads** ou no app **Meus Arquivos**).
 2. **Apareceu "Por segurança, seu telefone não pode instalar apps desconhecidos"?** Toque em **Configurações**, ative **Permitir desta fonte**, volte e toque em **Instalar**.
 3. **O Play Protect avisou que o app é desconhecido?** Toque em **Mais detalhes** e depois em **Instalar mesmo assim**. Isso acontece com qualquer app que não vem da Play Store.
 4. Na primeira abertura o celular precisa de internet. O app termina de se configurar sozinho e recarrega a página em alguns segundos.
-5. **Para atualizar:** baixe o APK da versão nova e instale por cima. Sua conta continua conectada.
+5. **Para atualizar:** a partir da versão 1.4, o app avisa quando sai uma versão nova. Toque em **Baixar e instalar** e sua conta continua conectada. Na primeira vez, o Android pede para ativar **Permitir desta fonte**, e o Play Protect pode pedir para analisar o app. Para procurar na hora, segure o ícone e toque em **Procurar versão nova**. Se você tem a 1.3 ou anterior, baixe o APK por aqui e instale por cima.
 6. **Para desinstalar:** segure o ícone do Clareira e toque em **Desinstalar**.
 
 ## Encontrou um erro?
@@ -33,6 +43,7 @@ Sim. O login é feito **direto na página oficial do Google**, como em qualquer 
 - Sua senha vai **direto para o Google**. O Clareira nunca vê nem guarda sua senha.
 - **Não temos acesso a nenhum dado da sua conta**: nem e-mail, nem histórico, nem o que você assiste.
 - O app **não envia nada para nós**. A única exceção é o **Relatar erro**, que só sai do seu celular se você mesmo tocar em Enviar, e traz apenas informações técnicas do app e do celular.
+- **Aviso de versão nova:** no máximo uma vez por dia, o app pergunta ao GitHub (este site) se saiu uma versão nova. O GitHub vê o seu endereço de internet, como qualquer site que você abre. Nada da sua conta nem do que você assiste vai junto.
 - Seu login fica salvo só no seu celular, como no navegador.
 
 ## Como foi feito
